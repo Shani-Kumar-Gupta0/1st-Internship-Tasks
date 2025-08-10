@@ -4,8 +4,8 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
 public class Transaction {
-    private String detail;
-    private String timestamp;
+    final private String detail;
+    final private String timestamp;
 
     public Transaction(String detail) {
         this.detail = detail;

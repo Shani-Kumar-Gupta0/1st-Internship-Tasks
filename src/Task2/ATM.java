@@ -3,8 +3,8 @@ package Task2;
 import java.util.Scanner;
 
 public class ATM {
-    private BankDatabase bank;
-    private Scanner scanner;
+    final private BankDatabase bank;
+    final private Scanner scanner;
 
     public ATM(BankDatabase bank) {
         this.bank = bank;

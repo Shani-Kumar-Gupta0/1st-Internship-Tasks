@@ -3,7 +3,7 @@ package Task2;
 import java.util.HashMap;
 
 public class BankDatabase {
-    private HashMap<String, User> users;
+    final private HashMap<String, User> users;
 
     public BankDatabase() {
         users = new HashMap<>();

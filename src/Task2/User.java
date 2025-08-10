@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class User {
-    private String userId;
-    private String pin;
+    final private String userId;
+    final private String pin;
     private double balance;
-    private List<Transaction> transactions;
+    final private List<Transaction> transactions;
 
     public User(String userId, String pin, double balance) {
         this.userId = userId;
